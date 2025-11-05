@@ -1,5 +1,6 @@
 use godot::classes::{Label, Sprite2D, Texture2D};
 use godot::prelude::*;
+use rand::prelude::*;
 
 struct MyExtension;
 
@@ -32,6 +33,14 @@ impl INode2D for Bugster {
         };
         instance.create_children();
         instance
+    }
+
+    fn physics_process(&mut self, delta: f64) {
+        let velocity = Vector2::new(
+            rand::random_range(-1.0..=1.0),
+            rand::random_range(-1.0..=1.0),
+        ) * 400.0;
+        self.base_mut().translate(velocity * delta as f32);
     }
 }
 

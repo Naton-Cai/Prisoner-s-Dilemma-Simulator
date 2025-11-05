@@ -3,3 +3,4 @@
 [node name="Node2D" type="Node2D"]
 
 [node name="Bugster" type="Bugster" parent="."]
+position = Vector2(268, 195)
