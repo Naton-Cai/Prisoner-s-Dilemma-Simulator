@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://bo32s38qf5hap"]
-
-[node name="Node2D" type="Node2D"]
-
-[node name="Bugster" type="Bugster" parent="."]
-position = Vector2(268, 195)
